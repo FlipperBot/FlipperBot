@@ -1,6 +1,6 @@
 [![FlipperBot · Уведомления в Telegram](cover-ru.jpg)](https://flipperbot.app/ru/?utm_source=github&utm_medium=organic_social&utm_campaign=github_profile&utm_content=ru)
 
-[English](README.md) · [Українська](README.uk.md) · **Русский**
+[Українська](README.md) · **Русский**
 
 Ищете подержанный телефон по выгодной цене? Выберите модель, место поиска и бюджет. FlipperBot следит за новыми объявлениями и снижением цен на **OLX в Украине**. Можно задать, на сколько процентов цена должна быть ниже рыночной.
 

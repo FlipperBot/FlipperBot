@@ -1,29 +1,29 @@
-[![FlipperBot · Marketplace alerts in Telegram](cover-en.jpg)](https://flipperbot.app/?utm_source=github&utm_medium=organic_social&utm_campaign=github_profile&utm_content=en)
+[![FlipperBot · Сповіщення в Telegram](cover-uk.jpg)](https://flipperbot.app/?utm_source=github&utm_medium=organic_social&utm_campaign=github_profile&utm_content=uk)
 
-**English** · [Українська](README.uk.md) · [Русский](README.ru.md)
+**Українська** · [Русский](README.ru.md)
 
-Looking for a used phone at the right price? Save the model, location and budget once. FlipperBot watches **OLX Ukraine** for new listings and price drops. You can also set how far below market a price must be to trigger an alert.
+Шукаєте вживаний телефон за вигідною ціною? Виберіть модель, місце пошуку й бюджет. FlipperBot стежить за новими оголошеннями та зниженням цін на **OLX в Україні**. Можна вказати, на скільки відсотків ціна має бути нижчою за ринкову.
 
-**[Open FlipperBot in Telegram](https://go.flipperbot.app/r/github_profile)** · [How it works](https://flipperbot.app/?utm_source=github&utm_medium=organic_social&utm_campaign=github_profile&utm_content=en)
+**[Відкрити FlipperBot у Telegram](https://go.flipperbot.app/r/github_profile)** · [Як це працює](https://flipperbot.app/?utm_source=github&utm_medium=organic_social&utm_campaign=github_profile&utm_content=uk)
 
-## From listing to alert
+## Від публікації до сповіщення
 
-In one recorded test, **2.35 seconds** passed between clicking Publish on OLX and receiving the Telegram alert. Delivery times vary.
+В одному записаному тесті від натискання «Опублікувати» на OLX до сповіщення в Telegram минуло **2,35 секунди**. Час доставки може відрізнятися.
 
-[![OLX listing and Telegram notification](alert.gif)](https://flipperbot.app/?utm_source=github&utm_medium=organic_social&utm_campaign=github_profile&utm_content=en#speed-video)
+[![Публікація на OLX та сповіщення в Telegram](alert.gif)](https://flipperbot.app/?utm_source=github&utm_medium=organic_social&utm_campaign=github_profile&utm_content=uk#speed-video)
 
-[Watch the full test](https://flipperbot.app/?utm_source=github&utm_medium=organic_social&utm_campaign=github_profile&utm_content=en#speed-video)
+[Переглянути весь тест](https://flipperbot.app/?utm_source=github&utm_medium=organic_social&utm_campaign=github_profile&utm_content=uk#speed-video)
 
-## Is the asking price fair?
+## Чи вигідна ціна?
 
-For a used **iPhone 16 Pro Max, 256 GB**, the median asking price across 600 listings in Ukraine was **₴36,200**. The middle half ranged from ₴34,500 to ₴38,500.
+Для вживаного **iPhone 16 Pro Max на 256 ГБ** медіанна ціна за 600 оголошеннями в Україні становила **36 200 грн**. Половина пропозицій у центрі вибірки коштувала від 34 500 до 38 500 грн.
 
-[![Market snapshot and price calculator in Ukrainian](prices.gif)](https://flipperbot.app/market/smartfony/iphone-16-pro-max/?utm_source=github&utm_medium=organic_social&utm_campaign=github_profile&utm_content=en_market)
+[![Ринкові ціни й калькулятор](prices.gif)](https://flipperbot.app/market/smartfony/iphone-16-pro-max/?utm_source=github&utm_medium=organic_social&utm_campaign=github_profile&utm_content=uk_market)
 
-At ₴34,500, the phone was ₴1,700 below the median. At ₴38,500, it was ₴2,300 above. These are asking prices from 8 Nov to 22 Dec 2026. Final sale prices may differ.
+За ціни 34 500 грн телефон був на 1 700 грн дешевший за медіану, а за 38 500 грн — на 2 300 грн дорожчий. Це ціни в оголошеннях за 8 листопада – 22 грудня 2026 року. Фактичні суми угод можуть відрізнятися.
 
-[Explore the price history](https://flipperbot.app/market/smartfony/iphone-16-pro-max/?utm_source=github&utm_medium=organic_social&utm_campaign=github_profile&utm_content=en_market)
+[Динаміка цін](https://flipperbot.app/market/smartfony/iphone-16-pro-max/?utm_source=github&utm_medium=organic_social&utm_campaign=github_profile&utm_content=uk_market)
 
 ---
 
-[Support](https://t.me/mhpvlv) · [YouTube](https://www.youtube.com/@FlipperUAbot) · [Telegram Apple](https://t.me/flipper_ua_apple) · [Telegram Samsung](https://t.me/flipper_ua_samsung)
+[Підтримка](https://t.me/mhpvlv) · [YouTube](https://www.youtube.com/@FlipperUAbot) · [Telegram Apple](https://t.me/flipper_ua_apple) · [Telegram Samsung](https://t.me/flipper_ua_samsung)
